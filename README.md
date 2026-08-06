@@ -97,4 +97,4 @@ omarchy theme set steam-modern
 
 ## License
 
-MIT © Omarchy & Antigravity
+MIT © Omarchy Themes
