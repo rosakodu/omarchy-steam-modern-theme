@@ -34,11 +34,11 @@ All wallpaper artworks have been programmatically processed using custom Python 
 
 ### Desktop Screenshots
 
-| Desktop View | Description |
-| ------------ | ----------- |
-| ![Hyprland & Dolphin View](screenshot-1.png) | **Dolphin File Manager** styled with native `SteamModern` Kvantum theme (Nordic-engine architecture), Papirus-Dark icons, and active window border (`#66C0F4`). |
-| ![Hyprland Desktop & hypr-dock](screenshot-2.png) | **Hyprland Workspace** with Google Chrome and Dolphin floating over **`hypr-dock`** (dark navy glass `#171A21` with `2px solid #66C0F4` electric blue border). |
-| ![Terminal & Fastfetch](screenshot-3.png) | **Kitty Terminal** displaying cyan fastfetch logo, custom prompt, and Steam Modern color palette. |
+![Hyprland & Dolphin View](screenshot-1.png)
+
+![Hyprland Desktop & hypr-dock](screenshot-2.png)
+
+![Terminal & Fastfetch](screenshot-3.png)
 
 ---
 
