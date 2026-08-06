@@ -78,18 +78,19 @@ All wallpaper artworks have been programmatically processed using custom Python 
 
 ## Installation
 
-### Method 1: Via Omarchy CLI
+### Method 1: Install from GitHub (Recommended)
+```bash
+omarchy theme install https://github.com/rosakodu/steam-modern.git
+```
+
+### Method 2: Switch to Theme (If Already Installed)
 ```bash
 omarchy theme set steam-modern
 ```
 
-### Method 2: Manual Installation
+### Method 3: Manual Installation
 ```bash
-# 1. Clone or copy theme into your Omarchy themes folder
-mkdir -p ~/.config/omarchy/themes/
 git clone https://github.com/rosakodu/steam-modern.git ~/.config/omarchy/themes/steam-modern
-
-# 2. Apply theme
 omarchy theme set steam-modern
 ```
 
