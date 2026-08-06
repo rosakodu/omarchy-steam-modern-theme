@@ -1,0 +1,70 @@
+@define-color background #171A21;
+@define-color foreground #C7D5E0;
+
+@define-color black #171A21;
+@define-color red #CD5C5C;
+@define-color green #6DC75F;
+@define-color yellow #E8C966;
+@define-color blue #66C0F4;
+@define-color magenta #8B6DB0;
+@define-color cyan #4ECDC4;
+@define-color white #ACB2B8;
+@define-color bright_black #2A475E;
+
+/* Adwaita Color Overrides */
+@define-color accent_bg_color @blue;
+@define-color accent_fg_color @background;
+@define-color accent_color @blue;
+
+@define-color window_bg_color @background;
+@define-color window_fg_color @foreground;
+
+@define-color view_bg_color #1B2838;
+@define-color view_fg_color @foreground;
+@define-color sidebar_bg_color @background;
+@define-color sidebar_fg_color @foreground;
+
+@define-color headerbar_bg_color @background;
+@define-color headerbar_fg_color @foreground;
+@define-color card_bg_color #1B2838;
+@define-color card_fg_color @foreground;
+
+@define-color popover_bg_color @background;
+@define-color popover_fg_color @foreground;
+
+@define-color dialog_bg_color @background;
+@define-color dialog_fg_color @foreground;
+
+/* GTK3 Legacy Variables */
+@define-color theme_fg_color @foreground;
+@define-color theme_text_color @foreground;
+@define-color theme_bg_color @background;
+@define-color theme_base_color #1B2838;
+@define-color theme_selected_bg_color @blue;
+@define-color theme_selected_fg_color #171A21;
+
+/* Menus & Popovers */
+menu, popover, .menu, .context-menu, window.popup {
+    background-color: #171A21;
+    color: #C7D5E0;
+    border: 1px solid #2A475E;
+}
+
+menuitem, .menuitem {
+    color: #C7D5E0;
+    padding: 4px 8px;
+}
+
+menuitem:hover, .menuitem:hover {
+    background-color: #2A475E;
+    color: #FFFFFF;
+}
+
+/* Smooth rounded corners for GTK elements */
+window, dialog, popover, menu, decoration, headerbar, .card, .dialog-action-box {
+    border-radius: 14px;
+}
+
+button, entry, dropdown, combo {
+    border-radius: 8px;
+}

@@ -1,0 +1,15 @@
+themes {
+    steam-modern {
+        fg "#C7D5E0"
+        bg "#171A21"
+        black "#171A21"
+        red "#CD5C5C"
+        green "#6DC75F"
+        yellow "#E8C966"
+        blue "#66C0F4"
+        magenta "#8B6DB0"
+        cyan "#4ECDC4"
+        white "#ACB2B8"
+        orange "#E5C07B"
+    }
+}

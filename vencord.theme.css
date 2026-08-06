@@ -1,0 +1,16 @@
+/**
+ * @name Steam Modern
+ * @author Omarchy Themes
+ * @version 1.0.0
+ * @description A dark theme inspired by Steam Modern UI
+ */
+
+:root {
+  --background-primary: #171a21;
+  --background-secondary: #1b2838;
+  --background-secondary-alt: #0e1621;
+  --background-tertiary: #0a0f17;
+  --accent-color: #66c0f4;
+  --text-normal: #c7d5e0;
+  --text-muted: #5c7a8c;
+}
