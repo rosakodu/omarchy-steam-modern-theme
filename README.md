@@ -72,7 +72,7 @@ All wallpaper artworks have been programmatically processed using custom Python 
 - **GTK 3, GTK 4 & Libadwaita (`gtk.css`)**: `@define-color` rules overriding Adwaita dark mode colors (`window_bg_color`, `view_bg_color`, `accent_bg_color`, `popover_bg_color`).
 - **`hypr-dock` Theme (`hypr-dock/steam-modern/`)**: Dark navy glass (`rgba(23, 26, 33, 0.90)`) with active Hyprland window border color (`2px solid #66C0F4`).
 - **Terminals**: Native configs for Kitty, Foot, Alacritty, Ghostty.
-- **App Themes**: Google Chrome / Chromium theme, VS Code, Vencord, Zellij, Neovim.
+- **App Themes**: Obsidian theme (`obsidian/`), Google Chrome / Chromium theme, VS Code, Vencord, Zellij, Neovim.
 
 ---
 

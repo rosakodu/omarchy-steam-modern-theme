@@ -1,0 +1,101 @@
+/* Steam Modern theme for Obsidian */
+
+.theme-dark,
+.theme-light {
+  /* Background colors */
+  --bg-primary: #171A21;
+  --bg-primary-alt: #1B2838;
+  --bg-secondary: #1B2838;
+  --bg-secondary-alt: #0E1621;
+  
+  --background-primary: #171A21;
+  --background-primary-alt: #1B2838;
+  --background-secondary: #1B2838;
+  --background-secondary-alt: #0E1621;
+  --background-modifier-border: #2A475E;
+  --background-modifier-form-field: #0E1621;
+  --background-modifier-box-shadow: rgba(0, 0, 0, 0.4);
+  --background-modifier-success: #6DC75F;
+  --background-modifier-error: #CD5C5C;
+  --background-modifier-error-hover: #E06C75;
+
+  /* Text colors */
+  --text-normal: #C7D5E0;
+  --text-muted: #5C7A8C;
+  --text-faint: #3A4E5E;
+  --text-accent: #66C0F4;
+  --text-accent-hover: #4ECDC4;
+  --text-selection: rgba(102, 192, 244, 0.3);
+  --text-highlight-bg: rgba(102, 192, 244, 0.25);
+
+  /* Accents & Buttons */
+  --interactive-normal: #1B2838;
+  --interactive-hover: #2A475E;
+  --interactive-accent: #66C0F4;
+  --interactive-accent-hover: #4ECDC4;
+  --interactive-success: #6DC75F;
+
+  /* Headers */
+  --h1-color: #66C0F4;
+  --h2-color: #4ECDC4;
+  --h3-color: #C7D5E0;
+  --h4-color: #ACB2B8;
+  --h5-color: #5C7A8C;
+  --h6-color: #3A4E5E;
+
+  /* Code blocks & Inline code */
+  --code-background: #0E1621;
+  --code-normal: #66C0F4;
+  --code-value: #E8C966;
+  --code-keyword: #8B6DB0;
+  --code-comment: #5C7A8C;
+
+  /* Title bar & Status bar */
+  --titlebar-background: #171A21;
+  --status-bar-background: #0E1621;
+  --status-bar-border-color: #2A475E;
+
+  /* Modals & Popovers */
+  --modal-background: #171A21;
+  --popover-background: #171A21;
+  --divider-color: #2A475E;
+
+  /* Tags */
+  --tag-bg: rgba(102, 192, 244, 0.15);
+  --tag-color: #66C0F4;
+  --tag-border: #2A475E;
+  --tag-radius: 6px;
+
+  /* Links */
+  --link-color: #66C0F4;
+  --link-color-hover: #4ECDC4;
+  --link-external-color: #1A9FFF;
+
+  /* Nav & File explorer */
+  --nav-item-color: #C7D5E0;
+  --nav-item-color-hover: #FFFFFF;
+  --nav-item-color-active: #66C0F4;
+  --nav-item-background-hover: rgba(102, 192, 244, 0.12);
+  --nav-item-background-active: rgba(102, 192, 244, 0.2);
+}
+
+/* Custom Steam Modern details */
+.titlebar-text {
+  font-weight: 600;
+  color: #66C0F4;
+}
+
+.cm-header-1, .markdown-rendered h1 {
+  border-bottom: 2px solid #2A475E;
+  padding-bottom: 6px;
+}
+
+.workspace-leaf-header-title {
+  color: #C7D5E0;
+  font-weight: 500;
+}
+
+.workspace-tab-header.is-active {
+  background-color: #1B2838;
+  border-bottom: 2px solid #66C0F4;
+}
