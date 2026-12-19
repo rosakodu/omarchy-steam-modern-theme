@@ -32,14 +32,6 @@ All wallpaper artworks have been programmatically processed using custom Python 
 
 ---
 
-### Desktop Screenshots
-
-![Hyprland & Dolphin View](screenshot-1.png)
-
-![Hyprland Desktop & hypr-dock](screenshot-2.png)
-
-![Terminal & Fastfetch](screenshot-3.png)
-
 ---
 
 ## Color Palette
