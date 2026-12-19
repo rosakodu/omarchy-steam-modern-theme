@@ -72,7 +72,7 @@ All wallpaper artworks have been programmatically processed using custom Python 
 
 ### Method 1: Install from GitHub (Recommended)
 ```bash
-omarchy theme install https://github.com/rosakodu/steam-modern.git
+omarchy theme install https://github.com/rosakodu/omarchy-steam-modern-theme.git
 ```
 
 ### Method 2: Switch to Theme (If Already Installed)
@@ -82,7 +82,7 @@ omarchy theme set steam-modern
 
 ### Method 3: Manual Installation
 ```bash
-git clone https://github.com/rosakodu/steam-modern.git ~/.config/omarchy/themes/steam-modern
+git clone https://github.com/rosakodu/omarchy-steam-modern-theme.git ~/.config/omarchy/themes/steam-modern
 omarchy theme set steam-modern
 ```
 
