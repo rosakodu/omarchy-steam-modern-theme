@@ -2,28 +2,41 @@
 # Inspired by the modern Steam client UI (2024+)
 # Deep navy backgrounds with electric blue accents
 
+mode = "dark"
+
 accent = "#66C0F4"
-cursor = "#C7D5E0"
-foreground = "#C7D5E0"
-background = "#171A21"
+selection = "#2A475E"
 selection_foreground = "#FFFFFF"
 selection_background = "#2A475E"
+muted = "#5C7A8C"
 
-# ANSI color palette
-color0  = "#171A21"  # Black  — Steam darkest background
-color1  = "#CD5C5C"  # Red    — muted Indian red
-color2  = "#6DC75F"  # Green  — purchase/online green
-color3  = "#E8C966"  # Yellow — warm gold highlights
-color4  = "#66C0F4"  # Blue   — Steam electric blue
-color5  = "#8B6DB0"  # Magenta — muted purple
-color6  = "#4ECDC4"  # Cyan   — teal accent
-color7  = "#ACB2B8"  # White  — Steam secondary text
+splash_background = "#171A21"
+splash_foreground = "#C7D5E0"
+splash_accent = "#66C0F4"
+splash_error = "#E06C75"
 
-color8  = "#2A475E"  # Bright Black  — Steam secondary surface
-color9  = "#E06C75"  # Bright Red    — lighter red
-color10 = "#98C379"  # Bright Green  — lighter green
-color11 = "#E5C07B"  # Bright Yellow — warm amber
-color12 = "#1A9FFF"  # Bright Blue   — Steam brand blue
-color13 = "#B48EAD"  # Bright Magenta — lilac
-color14 = "#56D4C8"  # Bright Cyan   — light teal
-color15 = "#E5E5E5"  # Bright White  — primary text
+background = "#171A21"
+dark_background = "#0E1621"
+darker_background = "#0A0F17"
+lighter_background = "#1B2838"
+
+foreground = "#C7D5E0"
+dark_foreground = "#5C7A8C"
+light_foreground = "#D7E2EC"
+bright_foreground = "#E5E5E5"
+
+red = "#CD5C5C"
+yellow = "#E8C966"
+orange = "#E5A05B"
+green = "#6DC75F"
+cyan = "#4ECDC4"
+blue = "#66C0F4"
+magenta = "#8B6DB0"
+brown = "#8B6B4A"
+
+bright_red = "#E06C75"
+bright_yellow = "#E5C07B"
+bright_green = "#98C379"
+bright_cyan = "#56D4C8"
+bright_blue = "#1A9FFF"
+bright_magenta = "#B48EAD"
